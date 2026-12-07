@@ -33,17 +33,27 @@ I am a **Software Engineer & AI Engineer at NeuroWebLabs** and a **FAST-NUCES So
 
 - **For Businesses & Founders:** Replacing repetitive manual operations, lead discovery, and outreach with end-to-end automated pipelines — alongside technical **Google SEO** and **AI search visibility (AEO & GEO)** across ChatGPT, Gemini, Claude, and Perplexity.
 - **For Engineering Teams:** Architecting stateful multi-agent systems (**LangGraph, AutoGen, MCP**), self-improving LLM pipelines (**DSPy**), high-concurrency web data infrastructure (**Go, Playwright**), and observable, low-latency inference gateways (**vLLM, LiteLLM, OpenTelemetry**).
-
-## What I Build
-
-| For Businesses (Growth & Automation) | For Engineering Teams (Production AI) |
-| :--- | :--- |
-| **Workflow & Ops Automation**<br>Replacing repetitive manual tasks, lead discovery, and outreach with reliable end-to-end pipelines. | **Autonomous Multi-Agent Systems**<br>Stateful workflow graphs, circuit breakers, and deterministic execution using LangGraph, AutoGen, and MCP. |
-| **Google SEO & Programmatic Search**<br>Building fast, search-engineered web platforms designed to capture high-intent organic traffic. | **Self-Improving AI Pipelines**<br>Automated prompt optimization, evaluation benchmarks, and LLM program compilation with DSPy. |
-| **AEO & GEO (AI Search Visibility)**<br>Auditing and engineering brand visibility and citations across ChatGPT, Gemini, Claude, and Perplexity. | **LLM Inference & Observability**<br>High-throughput serving, semantic caching, provider failover, and strict token cost control (vLLM, LiteLLM, OpenTelemetry). |
-| **Distributed Data & Growth Engines**<br>High-concurrency web data extraction and automated client acquisition infrastructure. | **Scalable Backend Architecture**<br>Low-latency APIs and distributed pipelines built with Python, Go, FastAPI, PostgreSQL, and Redis. |
-
 ---
+
+## Selected Production Systems
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+    <img src="./assets/projects-dark.svg" width="100%" alt="Selected Production Systems by Nadeem Ahmad — Marketing Agency Lead & Outreach Automation, Pre-Launch SEO Automation, and vLLM/DSPy Multi-Agent AI Engine" />
+  </picture>
+</div>
+
+<details>
+  <summary><strong>View system scope &amp; business impact (text summary)</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Marketing Agency Lead &amp; Outreach Automation (Private Production):</strong> Automated end-to-end lead discovery, qualification, and outreach pipelines for a marketing agency, eliminating manual prospecting and driving recurring client revenue.</li>
+    <li><strong>Pre-Launch Research &amp; SEO Automation Engine (Private Production):</strong> Built an automated pre-launch SEO workflow combining deep market/keyword research with structured deployment to scale organic search visibility from day one.</li>
+    <li><strong>Self-Improving Multi-Agent &amp; LLM Inference System (Production AI):</strong> Engineered deterministic multi-agent orchestration with automated prompt optimization and low-latency serving using <strong>vLLM</strong>, <strong>DSPy</strong>, and <strong>LangGraph</strong> to cut token burn and improve reliability.</li>
+  </ul>
+</details>
 
 ## Featured Systems & Work
 
