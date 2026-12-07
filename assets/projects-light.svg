@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="Selected Production Systems — Agency Lead Automation, Pre-Launch SEO Automation, and Production AI Engineering">
+  <defs>
+    <radialGradient id="cardGlowLight" cx="90%" cy="10%" r="65%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .card { fill: #F8FAFC; stroke: #E2E8F0; stroke-width: 1.5; }
+    .pill { fill: #FEF3C7; stroke: #FDE68A; stroke-width: 1; }
+    .pill-text { fill: #B45309; font-size: 9.5px; font-weight: 700; letter-spacing: 0.7px; }
+    .lock-text { fill: #94A3B8; font-size: 10px; font-weight: 600; }
+    .title { fill: #0F172A; font-size: 18px; font-weight: 800; letter-spacing: -0.3px; }
+    .desc { fill: #475569; font-size: 12.5px; font-weight: 400; }
+    .divider { stroke: #E2E8F0; stroke-width: 1; }
+    .meta { fill: #1E293B; font-size: 11.5px; font-weight: 600; }
+    .dot { fill: #D97706; }
+  </style>
+
+  
+  <g transform="translate(1, 1)">
+    <rect class="card" x="0" y="0" width="322" height="248" rx="16" />
+    <rect fill="url(#cardGlowLight)" x="1" y="1" width="320" height="246" rx="15" />
+
+    <rect class="pill" x="22" y="22" width="166" height="22" rx="11" />
+    <text class="font pill-text" x="34" y="36.5">01 • BUSINESS AUTOMATION</text>
+    <text class="font lock-text" x="248" y="36.5">PRIVATE</text>
+
+    <text class="font title" x="22" y="76">Agency Lead &amp;</text>
+    <text class="font title" x="22" y="99">Outreach Automation</text>
+
+    <text class="font desc" x="22" y="130">Automated a marketing agency's lead</text>
+    <text class="font desc" x="22" y="149">discovery and outreach workflows to</text>
+    <text class="font desc" x="22" y="168">generate recurring client revenue.</text>
+
+    <line class="divider" x1="22" y1="194" x2="300" y2="194" />
+    <circle class="dot" cx="27" cy="218" r="3.5" />
+    <text class="font meta" x="38" y="222">Lead Discovery • Outreach • Revenue</text>
+  </g>
+
+  
+  <g transform="translate(339, 1)">
+    <rect class="card" x="0" y="0" width="322" height="248" rx="16" />
+    <rect fill="url(#cardGlowLight)" x="1" y="1" width="320" height="246" rx="15" />
+
+    <rect class="pill" x="22" y="22" width="142" height="22" rx="11" />
+    <text class="font pill-text" x="34" y="36.5">02 • SEO AUTOMATION</text>
+    <text class="font lock-text" x="248" y="36.5">PRIVATE</text>
+
+    <text class="font title" x="22" y="76">Pre-Launch Research &amp;</text>
+    <text class="font title" x="22" y="99">SEO Automation</text>
+
+    <text class="font desc" x="22" y="130">Automated pre-launch market research</text>
+    <text class="font desc" x="22" y="149">and full SEO execution pipelines</text>
+    <text class="font desc" x="22" y="168">built for scalable organic growth.</text>
+
+    <line class="divider" x1="22" y1="194" x2="300" y2="194" />
+    <circle class="dot" cx="27" cy="218" r="3.5" />
+    <text class="font meta" x="38" y="222">Research • Technical SEO • Scale</text>
+  </g>
+
+  
+  <g transform="translate(677, 1)">
+    <rect class="card" x="0" y="0" width="322" height="248" rx="16" />
+    <rect fill="url(#cardGlowLight)" x="1" y="1" width="320" height="246" rx="15" />
+
+    <rect class="pill" x="22" y="22" width="138" height="22" rx="11" />
+    <text class="font pill-text" x="34" y="36.5">03 • PRODUCTION AI</text>
+    <text class="font lock-text" x="234" y="36.5">AI SYSTEM</text>
+
+    <text class="font title" x="22" y="76">Self-Improving AI &amp;</text>
+    <text class="font title" x="22" y="99">LLM Inference Engine</text>
+
+    <text class="font desc" x="22" y="130">Deterministic multi-agent workflows</text>
+    <text class="font desc" x="22" y="149">with automated prompt optimization</text>
+    <text class="font desc" x="22" y="168">and low-latency production serving.</text>
+
+    <line class="divider" x1="22" y1="194" x2="300" y2="194" />
+    <circle class="dot" cx="27" cy="218" r="3.5" />
+    <text class="font meta" x="38" y="222">vLLM • DSPy • LangGraph • Ray</text>
+  </g>
+</svg>
