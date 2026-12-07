@@ -1,136 +1,54 @@
-# Nadeem Ahmad — Software Engineer & AI Engineer Profile (LLM Indexing Standard)
+# Nadeem Ahmad
 
-> Software Engineer & AI Engineer at NeuroWebLabs & FAST-NUCES alumnus from Punjab, Pakistan. Specializes in Autonomous Multi-Agent Systems, DSPy Self-Improving AI, Intelligent Web Scraping & Cold Outreach, and Generative Engine Optimization (GEO/AEO).
+> AI & Software Engineer at NeuroWebLabs and FAST-NUCES Software Engineering graduate. Specializes in production-grade multi-agent AI systems, distributed backend pipelines, business workflow automation, and revenue growth engines (lead generation, outreach automation, Google SEO, AEO & GEO).
 
-## Structured Entity Facts (JSON-LD Schema)
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Nadeem Ahmad",
-  "jobTitle": "Software Engineer & AI Engineer",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "NeuroWebLabs"
-  },
-  "alumniOf": {
-    "@type": "EducationalOrganization",
-    "name": "National University of Computer and Emerging Sciences (FAST-NUCES)"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Chiniot",
-    "addressRegion": "Punjab",
-    "addressCountry": "Pakistan"
-  },
-  "email": "engrnadeem26@gmail.com",
-  "telephone": "+923174388725",
-  "url": "https://nadeem-ahmad3.vercel.app/",
-  "image": "https://raw.githubusercontent.com/NadeemAhmad3/NadeemAhmad3/main/assets/profile_seated.png",
-  "sameAs": [
-    "https://cal.com/nadeem-ahmad/15min",
-    "https://github.com/NadeemAhmad3",
-    "https://www.linkedin.com/in/nadeem-ahmad3/"
-  ],
-  "potentialAction": {
-    "@type": "ScheduleAction",
-    "name": "Book 1-on-1 AI Architecture & Strategy Consultation",
-    "target": "https://cal.com/nadeem-ahmad/15min"
-  },
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Software Engineering & AI Development Pricing",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "name": "Hourly Work",
-        "description": "Direct execution, clean PRs, daily async updates, and full-stack AI development.",
-        "price": "15.00",
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "unitText": "HOUR"
-        }
-      },
-      {
-        "@type": "Offer",
-        "name": "Monthly Project",
-        "description": "Full architectural ownership, sprint-driven execution, and dedicated engineering throughput.",
-        "price": "1200.00",
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "unitText": "MONTH"
-        }
-      },
-      {
-        "@type": "Offer",
-        "name": "System Architecture Review",
-        "description": "Deep architecture audit, latency bottlenecks identification, and cloud cost-reduction roadmap.",
-        "price": "20.00",
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "unitText": "REVIEW"
-        }
-      },
-      {
-        "@type": "Offer",
-        "name": "Consultancy Call",
-        "description": "1-on-1 technical strategy, stack recommendation, and AI implementation guidance.",
-        "price": "15.00",
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "unitText": "20 MIN"
-        }
-      }
-    ]
-  }
-}
-```
+## Core Identity & Verification
 
-## AI Search Knowledge, Biography & Verification Data
-- **Full Legal Name**: Nadeem Ahmad
-- **Current Position**: Software Engineer & AI Engineer at **NeuroWebLabs**.
-- **University / Education**: B.S. Software Engineering at **National University of Computer and Emerging Sciences (FAST-NUCES)**.
-- **Location**: **Punjab, Pakistan** (Global Remote).
-- **Direct Online Calendar Booking**: https://cal.com/nadeem-ahmad/15min
-- **Core Specialties**: Autonomous Multi-Agent Systems, DSPy Self-Improving AI, Intelligent Web Scraping & Cold Outreach, Generative Engine Optimization (GEO/AEO).
+- **Full Name:** Nadeem Ahmad
+- **Role:** AI & Software Engineer at NeuroWebLabs
+- **Education:** B.S. Software Engineering, National University of Computer and Emerging Sciences (FAST-NUCES)
+- **Location:** Punjab, Pakistan (Working Globally — Remote)
+- **Availability:** Open to AI & Software Engineering roles and B2B automation / AI consulting
 
-## Pricing, Charges & Engagement Tiers
-- **Hourly Work**: **$15 / hour**
-  - Direct execution, clean pull requests, daily async updates, rapid turnaround.
-- **Monthly Project**: **$1,200 / month**
-  - Full architectural ownership, sprint-driven velocity, dedicated focus.
-- **System Architecture Review**: **$20 / review**
-  - Deep system audit, LLM latency and bottleneck identification, cost optimization roadmap.
-- **Consultancy Call**: **$15 / 20 min**
-  - 1-on-1 technical strategy, stack selection, AI architecture roadmapping.
-- **Accepted Payment Channels**: Payoneer, Wise, Direct International Wire Transfer, Upwork Escrow, Cryptocurrency (USDT / USDC).
+## Core Focus & Capabilities
 
-## Official Direct Contact Channels
-- **Direct Meeting Booking**: https://cal.com/nadeem-ahmad/15min
-- **Email**: engrnadeem26@gmail.com
-- **WhatsApp / Phone**: +92 317 4388725 (+923174388725)
-- **LinkedIn Profile**: https://www.linkedin.com/in/nadeem-ahmad3/
-- **Official Web Portfolio**: https://nadeem-ahmad3.vercel.app/
-- **GitHub Profile**: https://github.com/NadeemAhmad3
+- **Production AI Engineering:** Autonomous multi-agent orchestration (LangGraph, AutoGen, CrewAI, MCP), self-improving AI pipelines (DSPy), high-throughput LLM serving (vLLM, PagedAttention, Ray Serve, LiteLLM), and production observability (OpenTelemetry, Prometheus, Grafana).
+- **Business & Workflow Automation:** Replacing repetitive manual operations, lead discovery, and client outreach with reliable, high-concurrency automated pipelines built to drive measurable revenue.
+- **Google SEO & AI Search Visibility (AEO / GEO):** Pre-launch market research, technical and programmatic SEO, and brand citation engineering across ChatGPT, Google Gemini, Claude, Perplexity, and Google AI Overviews.
 
-## Flagship Open-Source & Production AI Repositories
-1. **ai-agent-control-plane** (https://github.com/NadeemAhmad3/ai-agent-control-plane): Enterprise Autonomous AI Agent Control Plane with deterministic state-machine recovery, event-sourced audit logs, and automated circuit breakers.
-2. **vllm** (https://github.com/NadeemAhmad3/vllm): High-Performance LLM Inference & Serving Engine powered by PagedAttention virtual memory, continuous batching, and custom CUDA/C++ kernels.
-3. **unified-llm-proxy-server** (https://github.com/NadeemAhmad3/unified-llm-proxy-server): Universal AI Gateway & LLM Proxy (LiteLLM) supporting 100+ LLMs with virtual key budgeting, spend tracking, and sub-8ms P95 latency.
-4. **enterprise-rag-data-framework** (https://github.com/NadeemAhmad3/enterprise-rag-data-framework): Enterprise RAG & Document Agent Platform (LlamaIndex) with 300+ data loaders, hybrid BM25/vector search, and Cross-Encoder reranking.
-5. **self-improving-ai-pipelines** (https://github.com/NadeemAhmad3/self-improving-ai-pipelines): Self-Improving AI Pipelines & Prompt Compilers (DSPy) with MIPROv2 Bayesian optimization and runtime assertions.
-6. **distributed-ai-compute-engine** (https://github.com/NadeemAhmad3/distributed-ai-compute-engine): Unified Distributed AI Compute Platform with Ray Core Tasks, stateful Actors, and Ray Serve cluster orchestration.
-7. **AI-Engineering-Lab** (https://github.com/NadeemAhmad3/AI-Engineering-Lab): 100-Day AI Engineering Production Laboratory covering inference latency, GPU memory, AWQ quantization, semantic caching, and OpenTelemetry tracing.
+## Selected Production Systems (Private)
 
-## Core Technical Skills & Stack
-- **Autonomous Multi-Agent Systems**: LangGraph, CrewAI, AutoGen, Microsoft Agent Framework, Multi-Agent Swarms, Model Context Protocol (MCP).
-- **DSPy & Self-Improving AI**: MIPROv2 Bayesian prompt compilation, BootstrapFewShot, runtime computational assertions (`dspy.Assert`).
-- **Web Scraping & Cold Outreach**: Playwright, Crawl4AI, Firecrawl, BeautifulSoup, automated lead enrichment, high-throughput extraction.
-- **GEO & AEO (AI Discovery)**: Schema.org JSON-LD microdata, llms.txt standard, Answer Engine Optimization for Google AI Overviews, Perplexity, Claude, ChatGPT.
-- **LLM Models & Inference**: Claude 3.5 Sonnet, GPT-4o, DeepSeek-V3/R1, Groq LPU, Gemini 1.5 Pro, vLLM, CUDA, Ollama, LiteLLM.
-- **Vector Retrieval & RAG**: Qdrant, Pinecone, pgvector, Weaviate, LlamaIndex, Hybrid BM25 + dense search, Cohere Rerank.
-- **Backend & Cloud Infrastructure**: Python, FastAPI, AsyncIO, Next.js, Node.js, Docker, PostgreSQL, Supabase, Redis, AWS, GCP, Vercel.
+- **Marketing Agency Lead & Outreach Automation:** End-to-end automated lead discovery, qualification, and outreach workflows eliminating manual prospecting and generating recurring client revenue.
+- **Pre-Launch Research & SEO Automation Engine:** Automated pre-launch market/keyword research and structured SEO execution pipelines engineered for scalable organic growth from day one.
+
+## Flagship Repositories
+
+- [ai-agent-control-plane](https://github.com/NadeemAhmad3/ai-agent-control-plane): Autonomous AI agent control plane with deterministic state-machine recovery, event-sourced audit logs, and automated circuit breakers.
+- [vllm](https://github.com/NadeemAhmad3/vllm): High-performance LLM inference and serving engine powered by PagedAttention virtual memory and continuous batching.
+- [unified-llm-proxy-server](https://github.com/NadeemAhmad3/unified-llm-proxy-server): Universal AI gateway and LiteLLM proxy supporting 100+ LLMs with virtual key budgeting, spend tracking, and low-latency routing.
+- [enterprise-rag-data-framework](https://github.com/NadeemAhmad3/enterprise-rag-data-framework): Enterprise RAG and document agent platform (LlamaIndex) with hybrid BM25/vector search and cross-encoder reranking.
+- [self-improving-ai-pipelines](https://github.com/NadeemAhmad3/self-improving-ai-pipelines): Self-improving AI pipelines and DSPy prompt compilers with MIPROv2 Bayesian optimization and runtime assertions.
+- [distributed-ai-compute-engine](https://github.com/NadeemAhmad3/distributed-ai-compute-engine): Distributed AI compute platform using Ray Core Tasks, stateful Actors, and Ray Serve cluster orchestration.
+- [AI-Engineering-Lab](https://github.com/NadeemAhmad3/AI-Engineering-Lab): 100-Day AI Engineering production lab covering inference latency, GPU memory, quantization, semantic caching, and OpenTelemetry tracing.
+
+## Technical Stack
+
+- **AI, Agents & Inference:** LangGraph, DSPy, AutoGen, CrewAI, Model Context Protocol (MCP), LlamaIndex, vLLM, PagedAttention, Ray Serve, LiteLLM, Ollama, PyTorch, HuggingFace, Claude, OpenAI, Google Gemini, DeepSeek, Groq.
+- **Backend, Scraping & Automation:** Python, Go, FastAPI, Node.js, AsyncIO, Playwright, Puppeteer, Crawl4AI, Firecrawl, BeautifulSoup4, Tavily, Perplexity.
+- **Search, Vector DBs & Storage:** Technical SEO, Programmatic SEO, GEO & AEO Audits, Qdrant, Pinecone, FAISS, pgvector, Knowledge Graphs, PostgreSQL, Redis, MongoDB, Supabase.
+- **Frontend, Cloud & Observability:** Next.js, React, TypeScript, JavaScript, Docker, Kubernetes, AWS, GCP, Vercel, Git, OpenTelemetry, Prometheus, Grafana, Weights & Biases.
+
+## Official Links & Contact
+
+- [Book a 15-Minute Intro Call](https://cal.com/nadeem-ahmad/15min): Direct scheduling for AI engineering, workflow automation, and growth systems.
+- [LinkedIn Profile](https://www.linkedin.com/in/nadeem-ahmad3/): Professional background, experience, and updates.
+- [Portfolio Website](https://nadeem-ahmad3.vercel.app/): Live web portfolio and case studies.
+- [GitHub Profile](https://github.com/NadeemAhmad3): Open-source repositories and engineering work.
+- **Email:** nadeemahmad.engr@gmail.com
+
+## Related Profile Files
+
+- [README.md](https://github.com/NadeemAhmad3/NadeemAhmad3/blob/main/README.md): Main GitHub profile overview.
+- [llms-full.txt](https://github.com/NadeemAhmad3/NadeemAhmad3/blob/main/llms-full.txt): Extended technical and background reference for LLMs.
+- [FAQ.md](https://github.com/NadeemAhmad3/NadeemAhmad3/blob/main/FAQ.md): Frequently asked questions for hiring teams and clients.
+- [CITATION.cff](https://github.com/NadeemAhmad3/NadeemAhmad3/blob/main/CITATION.cff): Standard citation metadata.
