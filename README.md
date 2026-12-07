@@ -1,37 +1,29 @@
-<table>
-  <tr>
-    <td width="58%" valign="middle">
-      <h1>Nadeem Ahmad</h1>
-      <p>
-        <strong>AI &amp; Software Engineer | Business Automation, SEO, AEO &amp; GEO</strong>
-      </p>
-      <p>
-        Software Engineer &amp; AI Engineer at <strong>NeuroWebLabs</strong> and <strong>FAST-NUCES</strong> graduate. I build production-grade multi-agent AI systems for engineering teams and help businesses cut manual work, rank on Google, and get recommended by AI.
-      </p>
-      <p>
-        <a href="https://cal.com/nadeem-ahmad/15min">
-          <img src="https://img.shields.io/badge/Book_a_15--Min_Call-D97706?style=for-the-badge&logo=caldotcom&logoColor=white" alt="Book a 15-Minute Strategy Call with Nadeem Ahmad" />
-        </a>
-        <a href="https://www.linkedin.com/in/nadeem-ahmad3/">
-          <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=white" alt="Nadeem Ahmad LinkedIn Profile" />
-        </a>
-        <a href="https://nadeem-ahmad3.vercel.app/">
-          <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Nadeem Ahmad Portfolio" />
-        </a>
-        <a href="mailto:nadeemahmad.engr@gmail.com">
-          <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Nadeem Ahmad" />
-        </a>
-      </p>
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-        <img src="./assets/hero-light.svg" width="100%" alt="Nadeem Ahmad — Automation First, Production AI Systems, Google SEO, and AI Search Visibility (GEO and AEO)" />
-      </picture>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Nadeem Ahmad — AI & Software Engineer specializing in Production AI Systems, Business Automation, and Revenue Growth" />
+  </picture>
+
+  <br /><br />
+
+  <a href="https://cal.com/nadeem-ahmad/15min">
+    <img src="https://img.shields.io/badge/Book_Call-D97706?style=for-the-badge&logo=caldotcom&logoColor=white" height="30" alt="Book a Call with Nadeem Ahmad" />
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/nadeem-ahmad3/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="Nadeem Ahmad LinkedIn" />
+  </a>&nbsp;
+  <a href="https://nadeem-ahmad3.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white" height="30" alt="Nadeem Ahmad Portfolio" />
+  </a>&nbsp;
+  <a href="mailto:nadeemahmad.engr@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" height="30" alt="Email Nadeem Ahmad" />
+  </a>
+</div>
+
+<br />
+
+**Nadeem Ahmad** is an **AI & Software Engineer at NeuroWebLabs** and a **FAST-NUCES Software Engineering** graduate. I engineer production-grade multi-agent AI systems, distributed backend pipelines, and business automation engines that cut manual work and drive measurable revenue — alongside Google SEO and AI search visibility (AEO & GEO).
 
 ---
 
