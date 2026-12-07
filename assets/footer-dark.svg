@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 144" width="1000" height="144" role="img" aria-label="Let&#39;s build production AI systems and automated revenue engines">
+  <defs>
+    <radialGradient id="footerGlowDark" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .outer { fill: #0D1117; stroke: #21262D; stroke-width: 1.5; }
+    .eyebrow { fill: #F59E0B; font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; }
+    .headline { fill: #F8FAFC; font-size: 23px; font-weight: 800; letter-spacing: -0.4px; }
+    .sub { fill: #94A3B8; font-size: 13px; font-weight: 400; }
+  </style>
+
+  <rect class="outer" x="1" y="1" width="998" height="142" rx="16" />
+  <rect fill="url(#footerGlowDark)" x="2" y="2" width="996" height="140" rx="15" />
+
+  <text class="font eyebrow" x="500" y="38" text-anchor="middle">LET'S BUILD SOMETHING THAT SCALES</text>
+  <text class="font headline" x="500" y="74" text-anchor="middle">Hiring an AI Engineer — or ready to automate &amp; grow revenue?</text>
+  <text class="font sub" x="500" y="104" text-anchor="middle">Book a 15-minute intro call, connect on LinkedIn, or email nadeemahmad.engr@gmail.com directly.</text>
+</svg>

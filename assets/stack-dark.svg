@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 442" width="1000" height="442" role="img" aria-label="Core Technical Stack — AI Agents, LLM Inference, Backend Automation, Search, Vector DBs, Cloud and Observability">
+  <defs>
+    <radialGradient id="stackGlowDark" cx="92%" cy="8%" r="60%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .card { fill: #0D1117; stroke: #21262D; stroke-width: 1.5; }
+    .pill { fill: #261B0A; stroke: #78350F; stroke-width: 1; }
+    .pill-text { fill: #FBBF24; font-size: 9.5px; font-weight: 700; letter-spacing: 0.7px; }
+    .title { fill: #F8FAFC; font-size: 17px; font-weight: 800; letter-spacing: -0.3px; }
+    .subrow { fill: #161B22; stroke: #2B313A; stroke-width: 1; }
+    .label { fill: #F59E0B; font-size: 9px; font-weight: 700; letter-spacing: 0.7px; }
+    .skills { fill: #E2E8F0; font-size: 11.5px; font-weight: 500; }
+    .skills-sm { fill: #E2E8F0; font-size: 11px; font-weight: 500; }
+  </style>
+
+  
+  <g transform="translate(1, 1)">
+    <rect class="card" x="0" y="0" width="491" height="212" rx="16" />
+    <rect fill="url(#stackGlowDark)" x="1" y="1" width="489" height="210" rx="15" />
+    <rect class="pill" x="22" y="18" width="128" height="20" rx="10" />
+    <text class="font pill-text" x="34" y="31.5">01 • AI &amp; INFERENCE</text>
+    <text class="font title" x="22" y="61">AI, Agents &amp; LLM Inference</text>
+
+    <rect class="subrow" x="22" y="74" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="87">AGENTS &amp; ORCHESTRATION</text>
+    <text class="font skills" x="34" y="103">LangGraph • DSPy • AutoGen • CrewAI • MCP • LlamaIndex</text>
+
+    <rect class="subrow" x="22" y="116" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="129">SERVING &amp; GATEWAYS</text>
+    <text class="font skills" x="34" y="145">vLLM • PagedAttention • Ray Serve • LiteLLM • Ollama</text>
+
+    <rect class="subrow" x="22" y="158" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="171">MODELS &amp; ML</text>
+    <text class="font skills-sm" x="34" y="187">PyTorch • HuggingFace • Claude • OpenAI • Gemini • DeepSeek • Groq</text>
+  </g>
+
+  
+  <g transform="translate(508, 1)">
+    <rect class="card" x="0" y="0" width="491" height="212" rx="16" />
+    <rect fill="url(#stackGlowDark)" x="1" y="1" width="489" height="210" rx="15" />
+    <rect class="pill" x="22" y="18" width="142" height="20" rx="10" />
+    <text class="font pill-text" x="34" y="31.5">02 • DATA &amp; PIPELINES</text>
+    <text class="font title" x="22" y="61">Backend, Scraping &amp; Automation</text>
+
+    <rect class="subrow" x="22" y="74" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="87">CORE BACKEND</text>
+    <text class="font skills" x="34" y="103">Python • Go • FastAPI • Node.js • AsyncIO</text>
+
+    <rect class="subrow" x="22" y="116" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="129">BROWSER &amp; EXTRACTION</text>
+    <text class="font skills" x="34" y="145">Playwright • Puppeteer • Crawl4AI • Firecrawl</text>
+
+    <rect class="subrow" x="22" y="158" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="171">PARSING &amp; GROWTH PIPELINES</text>
+    <text class="font skills" x="34" y="187">BeautifulSoup4 • Tavily • Perplexity • Outreach Engines</text>
+  </g>
+
+  
+  <g transform="translate(1, 229)">
+    <rect class="card" x="0" y="0" width="491" height="212" rx="16" />
+    <rect fill="url(#stackGlowDark)" x="1" y="1" width="489" height="210" rx="15" />
+    <rect class="pill" x="22" y="18" width="136" height="20" rx="10" />
+    <text class="font pill-text" x="34" y="31.5">03 • SEARCH &amp; DATA</text>
+    <text class="font title" x="22" y="61">Search, Vector DBs &amp; Storage</text>
+
+    <rect class="subrow" x="22" y="74" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="87">SEARCH VISIBILITY</text>
+    <text class="font skills" x="34" y="103">Technical SEO • Programmatic SEO • GEO &amp; AEO Audits</text>
+
+    <rect class="subrow" x="22" y="116" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="129">VECTOR &amp; RAG</text>
+    <text class="font skills" x="34" y="145">Qdrant • Pinecone • FAISS • pgvector • Knowledge Graphs</text>
+
+    <rect class="subrow" x="22" y="158" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="171">DATABASES &amp; CACHE</text>
+    <text class="font skills" x="34" y="187">PostgreSQL • Redis • MongoDB • Supabase</text>
+  </g>
+
+  
+  <g transform="translate(508, 229)">
+    <rect class="card" x="0" y="0" width="491" height="212" rx="16" />
+    <rect fill="url(#stackGlowDark)" x="1" y="1" width="489" height="210" rx="15" />
+    <rect class="pill" x="22" y="18" width="150" height="20" rx="10" />
+    <text class="font pill-text" x="34" y="31.5">04 • INFRA &amp; SCALE</text>
+    <text class="font title" x="22" y="61">Frontend, Cloud &amp; Observability</text>
+
+    <rect class="subrow" x="22" y="74" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="87">FRONTEND</text>
+    <text class="font skills" x="34" y="103">Next.js • React • TypeScript • JavaScript</text>
+
+    <rect class="subrow" x="22" y="116" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="129">CLOUD &amp; DEPLOYMENT</text>
+    <text class="font skills" x="34" y="145">Docker • Kubernetes • AWS • GCP • Vercel • Git</text>
+
+    <rect class="subrow" x="22" y="158" width="447" height="36" rx="8" />
+    <text class="font label" x="34" y="171">OBSERVABILITY &amp; EVALS</text>
+    <text class="font skills" x="34" y="187">OpenTelemetry • Prometheus • Grafana • Weights &amp; Biases</text>
+  </g>
+</svg>
