@@ -54,7 +54,6 @@ I am a **Software Engineer & AI Engineer at NeuroWebLabs** and a **FAST-NUCES So
     <li><strong>Self-Improving Multi-Agent &amp; LLM Inference System (Production AI):</strong> Engineered deterministic multi-agent orchestration with automated prompt optimization and low-latency serving using <strong>vLLM</strong>, <strong>DSPy</strong>, and <strong>LangGraph</strong> to cut token burn and improve reliability.</li>
   </ul>
 </details>
----
 
 ## Core Technical Stack
 
