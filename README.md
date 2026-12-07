@@ -5,7 +5,7 @@
     <img src="./assets/hero-dark.svg" width="100%" alt="Nadeem Ahmad — AI & Software Engineer specializing in Production AI Systems, Business Automation, and Revenue Growth" />
   </picture>
 
-  <br /><br />
+  <br />
 
   <a href="https://cal.com/nadeem-ahmad/15min">
     <img src="https://img.shields.io/badge/Book_Call-D97706?style=for-the-badge&logo=caldotcom&logoColor=white" height="30" alt="Book a Call with Nadeem Ahmad" />
@@ -21,19 +21,13 @@
   </a>
 </div>
 
-<br />
-
-**Nadeem Ahmad** is an **AI & Software Engineer at NeuroWebLabs** and a **FAST-NUCES Software Engineering** graduate. I engineer production-grade multi-agent AI systems, distributed backend pipelines, and business automation engines that cut manual work and drive measurable revenue — alongside Google SEO and AI search visibility (AEO & GEO).
-
 ---
 
-## About
+## About Nadeem Ahmad
 
 I am a **Software Engineer & AI Engineer at NeuroWebLabs** and a **FAST-NUCES Software Engineering** graduate.
 
-My work sits at the intersection of **production AI engineering**, **distributed systems**, and **search growth**. I take AI systems from fragile demos to high-concurrency production architectures, and I help businesses replace manual operations with automated workflows that drive measurable revenue.
-
----
+I engineer **production-grade multi-agent AI systems**, **distributed backend pipelines**, and **business automation engines** that eliminate manual operations and drive measurable revenue — alongside technical **Google SEO** and **AI search visibility (AEO & GEO)**.
 
 ## What I Build
 
