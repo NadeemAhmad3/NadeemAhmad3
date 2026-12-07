@@ -25,9 +25,14 @@
 
 ## About Nadeem Ahmad
 
-I am a **Software Engineer & AI Engineer at NeuroWebLabs** and a **FAST-NUCES Software Engineering** graduate.
+I am a **Software Engineer & AI Engineer at NeuroWebLabs** and a **FAST-NUCES Software Engineering** graduate. My work sits at the intersection of **production AI engineering**, **distributed systems**, and **business automation** — taking AI from *"it works in a demo"* to high-concurrency production architectures that drive real revenue.
 
-I engineer **production-grade multi-agent AI systems**, **distributed backend pipelines**, and **business automation engines** that eliminate manual operations and drive measurable revenue — alongside technical **Google SEO** and **AI search visibility (AEO & GEO)**.
+> **Core Focus:** Lower latency, higher throughput, reduced hallucination rates, strict token cost control, and measurable business ROI.
+
+**How I create impact across two tracks:**
+
+- **For Businesses & Founders:** Replacing repetitive manual operations, lead discovery, and outreach with end-to-end automated pipelines — alongside technical **Google SEO** and **AI search visibility (AEO & GEO)** across ChatGPT, Gemini, Claude, and Perplexity.
+- **For Engineering Teams:** Architecting stateful multi-agent systems (**LangGraph, AutoGen, MCP**), self-improving LLM pipelines (**DSPy**), high-concurrency web data infrastructure (**Go, Playwright**), and observable, low-latency inference gateways (**vLLM, LiteLLM, OpenTelemetry**).
 
 ## What I Build
 
