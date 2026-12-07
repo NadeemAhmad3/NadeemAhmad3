@@ -54,33 +54,50 @@ I am a **Software Engineer & AI Engineer at NeuroWebLabs** and a **FAST-NUCES So
     <li><strong>Self-Improving Multi-Agent &amp; LLM Inference System (Production AI):</strong> Engineered deterministic multi-agent orchestration with automated prompt optimization and low-latency serving using <strong>vLLM</strong>, <strong>DSPy</strong>, and <strong>LangGraph</strong> to cut token burn and improve reliability.</li>
   </ul>
 </details>
-
-## Featured Systems & Work
-
-> *Each entry below will link directly to a live repository, architecture breakdown, or case study.*
-
-| System | Focus | Architecture & Impact |
-| :--- | :--- | :--- |
-| **[Project 1 — Multi-Agent Platform](#)** | Production AI | Stateful LangGraph + DSPy orchestration with evaluation benchmarks and reduced token burn. |
-| **[Project 2 — SEO / GEO Growth Engine](#)** | Search & AI Visibility | Automated local/programmatic SEO and AI-citation architecture engineered for Google & LLM discovery. |
-| **[Project 3 — Distributed Data Pipeline](#)** | Automation & Scraping | High-concurrency Go + Playwright extraction and outreach automation pipeline. |
-
 ---
 
 ## Core Technical Stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| **AI & Multi-Agent** | LangGraph, DSPy, AutoGen, LlamaIndex, MCP, PyTorch, vLLM, LiteLLM, Ray |
-| **Search, SEO & Data** | Technical SEO, GEO/AEO Audits, Qdrant, Pinecone, FAISS, pgvector, Knowledge Graphs |
-| **Backend & Pipelines** | Python, Go, FastAPI, Playwright, AsyncIO, PostgreSQL, Redis, MongoDB |
-| **Frontend & Infra** | TypeScript, Next.js, React, Docker, Kubernetes, AWS, GCP, OpenTelemetry, Prometheus, Grafana |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" width="100%" alt="Nadeem Ahmad Core Technical Stack — LangGraph, DSPy, vLLM, PagedAttention, Ray Serve, LiteLLM, Python, Go, FastAPI, Playwright, Qdrant, PostgreSQL, Next.js, Kubernetes, OpenTelemetry" />
+  </picture>
+</div>
+
+<details>
+  <summary><strong>Full crawlable tech stack index (text view)</strong></summary>
+  <br />
+  <ul>
+    <li><strong>AI, Agents &amp; LLM Inference:</strong> LangGraph, DSPy, AutoGen, CrewAI, Model Context Protocol (MCP), LlamaIndex, vLLM, PagedAttention, Ray Serve, LiteLLM, Ollama, PyTorch, HuggingFace, Claude, OpenAI, Google Gemini, DeepSeek, Groq.</li>
+    <li><strong>Backend, Scraping &amp; Automation:</strong> Python, Go, FastAPI, Node.js, AsyncIO, Playwright, Puppeteer, Crawl4AI, Firecrawl, BeautifulSoup4, Tavily, Perplexity, automated outreach pipelines.</li>
+    <li><strong>Search, Vector DBs &amp; Data:</strong> Technical SEO, Programmatic SEO, GEO &amp; AEO Audits, Qdrant, Pinecone, FAISS, pgvector, Knowledge Graphs, PostgreSQL, Redis, MongoDB, Supabase.</li>
+    <li><strong>Frontend, Cloud &amp; Observability:</strong> Next.js, React, TypeScript, JavaScript, Docker, Kubernetes, AWS, GCP, Vercel, Git, OpenTelemetry, Prometheus, Grafana, Weights &amp; Biases.</li>
+  </ul>
+</details>
 
 ---
 
-## Work With Me
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer-dark.svg" width="100%" alt="Work with Nadeem Ahmad — AI Engineering Roles, Business Automation, and Revenue Growth Systems" />
+  </picture>
 
-I focus on measurable engineering and business outcomes: **lower latency, higher throughput, lower token burn, stronger Google & AI visibility, and real revenue impact.**
+  <br />
 
-- **Hiring for an AI / Software Engineering role?** Reach out via [LinkedIn](https://www.linkedin.com/in/nadeem-ahmad3/) or [nadeemahmad.engr@gmail.com](mailto:nadeemahmad.engr@gmail.com).
-- **Looking to automate workflows or grow your Google & AI search visibility?** [Book a 15-minute intro call](https://cal.com/nadeem-ahmad/15min).
+  <a href="https://cal.com/nadeem-ahmad/15min">
+    <img src="https://img.shields.io/badge/Book_15--Min_Call-D97706?style=for-the-badge&logo=caldotcom&logoColor=white" height="30" alt="Book a 15-Minute Strategy Call with Nadeem Ahmad" />
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/nadeem-ahmad3/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="Nadeem Ahmad LinkedIn" />
+  </a>&nbsp;
+  <a href="https://nadeem-ahmad3.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white" height="30" alt="Nadeem Ahmad Portfolio" />
+  </a>&nbsp;
+  <a href="mailto:nadeemahmad.engr@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" height="30" alt="Email Nadeem Ahmad" />
+  </a>
+</div>
