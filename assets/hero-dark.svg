@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 306" width="420" height="306" role="img" aria-label="Automation First — Production AI, Google SEO, and AI Visibility">
+  <style>
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .card { fill: #0D1117; stroke: #30363D; stroke-width: 1.5; }
+    .pill { fill: #291D0A; stroke: #78350F; stroke-width: 1; }
+    .pill-text { fill: #FBBF24; font-size: 10.5px; font-weight: 700; letter-spacing: 0.5px; }
+    .muted-title { fill: #64748B; font-size: 15.5px; font-weight: 600; }
+    .main-title { fill: #F8FAFC; font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+    .row-bg { fill: #161B22; stroke: #30363D; stroke-width: 1; }
+    .row-title { fill: #F8FAFC; font-size: 13px; font-weight: 700; }
+    .row-sub { fill: #94A3B8; font-size: 11px; font-weight: 500; }
+    .icon-bg { fill: #291D0A; }
+    .icon-stroke { stroke: #F59E0B; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .live-dot { fill: #10B981; animation: pulse 2.2s infinite ease-in-out; }
+  </style>
+
+  
+  <rect class="card" x="2" y="2" width="416" height="302" rx="16" />
+
+  
+  <rect class="pill" x="24" y="22" width="244" height="24" rx="12" />
+  <circle class="live-dot" cx="38" cy="34" r="4" />
+  <text class="font pill-text" x="50" y="37.5">OPEN TO ROLES &amp; CONSULTING</text>
+
+  
+  <text class="font muted-title" x="24" y="75">Manual tasks &amp; busywork</text>
+  <line x1="22" y1="70" x2="210" y2="70" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" />
+
+  <text class="font main-title" x="24" y="106">Automation First.</text>
+  <rect x="24" y="114" width="68" height="3.5" rx="2" fill="#F59E0B" />
+
+  
+  <line x1="24" y1="132" x2="396" y2="132" stroke="#30363D" stroke-width="1" />
+
+  
+  <rect class="row-bg" x="24" y="144" width="372" height="44" rx="10" />
+  <rect class="icon-bg" x="36" y="154" width="24" height="24" rx="6" />
+  <path class="icon-stroke" d="M44 166h8M48 162v8" />
+  <text class="font row-title" x="72" y="163">Production AI &amp; Multi-Agent Systems</text>
+  <text class="font row-sub" x="72" y="178">LangGraph • DSPy • vLLM • Distributed Pipelines</text>
+
+  
+  <rect class="row-bg" x="24" y="196" width="372" height="44" rx="10" />
+  <rect class="icon-bg" x="36" y="206" width="24" height="24" rx="6" />
+  <circle class="icon-stroke" cx="47" cy="217" r="4.5" />
+  <line class="icon-stroke" x1="50.5" y1="220.5" x2="53.5" y2="223.5" />
+  <text class="font row-title" x="72" y="215">Get Found on Google (SEO)</text>
+  <text class="font row-sub" x="72" y="230">Technical, Local &amp; Programmatic Search Growth</text>
+
+  
+  <rect class="row-bg" x="24" y="248" width="372" height="44" rx="10" />
+  <rect class="icon-bg" x="36" y="258" width="24" height="24" rx="6" />
+  <path class="icon-stroke" d="M48 264l1.5 4.5L54 270l-4.5 1.5L48 276l-1.5-4.5L42 270l4.5-1.5z" />
+  <text class="font row-title" x="72" y="267">Be Visible in AI (GEO &amp; AEO)</text>
+  <text class="font row-sub" x="72" y="282">Brand Citations in ChatGPT, Gemini, Claude &amp; Perplexity</text>
+</svg>
