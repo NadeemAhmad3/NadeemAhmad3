@@ -3,14 +3,14 @@
   "@graph": [
     {
       "@type": "ProfilePage",
-      "@id": "https://github.com/NadeemAhmad3#profilepage",
+      "@id": "https://github.com/NadeemAhmad3/#profilepage",
       "url": "https://github.com/NadeemAhmad3",
-      "name": "Nadeem Ahmad — Software Engineer & AI Engineer Profile",
+      "name": "Nadeem Ahmad — AI & Software Engineer Profile",
       "mainEntity": {
         "@id": "https://github.com/NadeemAhmad3/#person"
       },
       "dateCreated": "2024-01-01T00:00:00+00:00",
-      "dateModified": "2026-10-09T00:00:00+00:00"
+      "dateModified": "2026-12-07T00:00:00+00:00"
     },
     {
       "@type": "Person",
@@ -18,13 +18,12 @@
       "name": "Nadeem Ahmad",
       "givenName": "Nadeem",
       "familyName": "Ahmad",
-      "jobTitle": "Software Engineer & AI Engineer",
-      "description": "Software Engineer & AI Engineer at NeuroWebLabs and FAST-NUCES alumnus from Punjab, Pakistan. Specializes in Autonomous Multi-Agent Systems, DSPy Self-Improving AI, Intelligent Web Scraping & Cold Outreach, and Generative Engine Optimization (GEO/AEO).",
-      "disambiguatingDescription": "Software Engineer and AI Engineer specializing in Autonomous Multi-Agent Workflows, DSPy Prompt Optimization, Web Scraping Automation, and Generative Engine Optimization (GEO/AEO).",
+      "jobTitle": "AI & Software Engineer",
+      "description": "AI & Software Engineer at NeuroWebLabs and FAST-NUCES Software Engineering graduate from Chiniot, Punjab, Pakistan. Builds production-grade multi-agent AI systems, distributed backend pipelines, and business automation engines that cut manual work and scale revenue — alongside Google SEO and AI search visibility (AEO & GEO).",
+      "disambiguatingDescription": "AI & Software Engineer at NeuroWebLabs specializing in Production AI Systems, Business & Workflow Automation, Revenue Growth Pipelines, and Search Visibility (SEO, AEO & GEO).",
       "url": "https://nadeem-ahmad3.vercel.app/",
-      "image": "https://raw.githubusercontent.com/NadeemAhmad3/NadeemAhmad3/main/assets/profile_seated.png",
-      "email": "engrnadeem26@gmail.com",
-      "telephone": "+923174388725",
+      "image": "https://github.com/NadeemAhmad3.png",
+      "email": "mailto:nadeemahmad.engr@gmail.com",
       "worksFor": {
         "@type": "Organization",
         "name": "NeuroWebLabs",
@@ -42,84 +41,58 @@
         "addressCountry": "Pakistan"
       },
       "sameAs": [
-        "https://cal.com/nadeem-ahmad/15min",
         "https://github.com/NadeemAhmad3",
         "https://www.linkedin.com/in/nadeem-ahmad3/",
-        "https://nadeem-ahmad3.vercel.app/"
+        "https://nadeem-ahmad3.vercel.app/",
+        "https://cal.com/nadeem-ahmad/15min"
       ],
       "potentialAction": {
         "@type": "ScheduleAction",
-        "name": "Book 1-on-1 AI Architecture & Strategy Consultation",
+        "name": "Book a 15-Minute Intro Call",
         "target": "https://cal.com/nadeem-ahmad/15min"
       },
       "knowsAbout": [
         "Software Engineering",
-        "Autonomous Multi-Agent Systems",
-        "DSPy Prompt Compilation & Optimization",
-        "Intelligent Web Scraping (Playwright, Crawl4AI, Firecrawl)",
+        "Production AI Engineering",
+        "Autonomous Multi-Agent Systems (LangGraph, AutoGen, CrewAI, MCP)",
+        "Self-Improving AI Pipelines (DSPy)",
+        "High-Throughput LLM Inference (vLLM, PagedAttention, Ray Serve, LiteLLM)",
+        "Business & Workflow Automation",
+        "Lead Discovery & Outreach Automation",
+        "Distributed Web Data Pipelines (Go, Python, FastAPI, Playwright, Crawl4AI, Firecrawl)",
+        "Retrieval-Augmented Generation (LlamaIndex, Qdrant, Pinecone, FAISS, pgvector)",
+        "Technical & Programmatic SEO",
         "Generative Engine Optimization (GEO)",
         "Answer Engine Optimization (AEO)",
-        "Retrieval-Augmented Generation (RAG, LlamaIndex, Qdrant)",
-        "High-Throughput LLM Inference (vLLM, CUDA)",
-        "AI Gateways & Proxy Servers (LiteLLM)",
-        "FastAPI & Python",
-        "Next.js & React",
-        "Cold Outreach & Lead Enrichment Automation"
+        "Full-Stack Development (Next.js, React, TypeScript, PostgreSQL, Redis)",
+        "Cloud & AI Observability (Docker, Kubernetes, AWS, GCP, OpenTelemetry, Prometheus, Grafana)"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Software Engineering & AI Development Pricing",
+        "name": "AI Engineering & Business Automation Services",
         "itemListElement": [
           {
             "@type": "Offer",
-            "name": "Hourly Work",
-            "description": "Direct execution, clean PRs, daily async updates, and full-stack AI development.",
-            "price": "15.00",
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "15.00",
-              "priceCurrency": "USD",
-              "unitText": "HOUR"
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Production AI & Multi-Agent Engineering",
+              "description": "Architecture, optimization, and deployment of deterministic multi-agent workflows, DSPy pipelines, and low-latency LLM serving."
             }
           },
           {
             "@type": "Offer",
-            "name": "Monthly Project",
-            "description": "Full architectural ownership, sprint-driven execution, and dedicated engineering throughput.",
-            "price": "1200.00",
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "1200.00",
-              "priceCurrency": "USD",
-              "unitText": "MONTH"
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business & Workflow Automation",
+              "description": "End-to-end operational automation, distributed lead discovery, and outreach engines built to cut manual work and drive revenue."
             }
           },
           {
             "@type": "Offer",
-            "name": "System Architecture Review",
-            "description": "Deep architecture audit, latency bottlenecks identification, and cloud cost-reduction roadmap.",
-            "price": "20.00",
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "20.00",
-              "priceCurrency": "USD",
-              "unitText": "REVIEW"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Consultancy Call",
-            "description": "1-on-1 technical strategy, stack recommendation, and AI implementation guidance.",
-            "price": "15.00",
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "15.00",
-              "priceCurrency": "USD",
-              "unitText": "20 MIN"
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Google SEO & AI Search Visibility (AEO / GEO)",
+              "description": "Pre-launch research, technical and programmatic SEO, and brand citation engineering across Google, ChatGPT, Gemini, Claude, and Perplexity."
             }
           }
         ]
@@ -128,15 +101,13 @@
     {
       "@type": "ProfessionalService",
       "@id": "https://github.com/NadeemAhmad3/#service",
-      "name": "Nadeem Ahmad Software & AI Engineering Services",
-      "founder": "https://github.com/NadeemAhmad3/#person",
-      "email": "engrnadeem26@gmail.com",
-      "telephone": "+923174388725",
+      "name": "Nadeem Ahmad — AI Engineering & Business Automation",
+      "founder": {
+        "@id": "https://github.com/NadeemAhmad3/#person"
+      },
+      "email": "mailto:nadeemahmad.engr@gmail.com",
       "url": "https://cal.com/nadeem-ahmad/15min",
-      "priceRange": "$15/hr • $1,200/mo • $20 review • $15 consultancy",
-      "paymentAccepted": "Payoneer, Wise, Direct Bank Wire Transfer, Upwork, Cryptocurrency (USDT, USDC)",
-      "currenciesAccepted": "USD, EUR, GBP, AED, PKR",
-      "areaServed": "Global (Worldwide Remote)"
+      "areaServed": "Worldwide"
     }
   ]
 }
