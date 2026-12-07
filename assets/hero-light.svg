@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Nadeem Ahmad — Production AI Engineering, Business Automation, and Revenue Growth">
+  <defs>
+    <radialGradient id="amberGlowLight" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .outer { fill: #F8FAFC; stroke: #E2E8F0; stroke-width: 1.5; }
+    .pill { fill: #FEF3C7; stroke: #FDE68A; stroke-width: 1; }
+    .pill-text { fill: #B45309; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    .muted { fill: #94A3B8; font-size: 15px; font-weight: 600; }
+    .h1-dark { fill: #0F172A; font-size: 36px; font-weight: 800; letter-spacing: -0.8px; }
+    .h1-accent { fill: #D97706; font-size: 36px; font-weight: 800; letter-spacing: -0.8px; }
+    .sub { fill: #475569; font-size: 14.5px; font-weight: 400; }
+    .row { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1; }
+    .row-title { fill: #0F172A; font-size: 14.5px; font-weight: 700; }
+    .row-sub { fill: #64748B; font-size: 12px; font-weight: 500; }
+    .icon-box { fill: #FEF3C7; stroke: #FDE68A; stroke-width: 0.8; }
+    .icon { stroke: #D97706; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .dot { fill: #10B981; animation: pulse 2.2s infinite ease-in-out; }
+  </style>
+
+  
+  <rect class="outer" x="1" y="1" width="998" height="288" rx="18" />
+  <rect fill="url(#amberGlowLight)" x="2" y="2" width="996" height="286" rx="17" />
+
+  
+  <rect class="pill" x="42" y="34" width="240" height="26" rx="13" />
+  <circle class="dot" cx="57" cy="47" r="4" />
+  <text class="font pill-text" x="69" y="50.5">OPEN TO ROLES &amp; CONSULTING</text>
+
+  <text class="font muted" x="42" y="96">Manual tasks &amp; fragile LLM demos</text>
+  <line x1="40" y1="91" x2="290" y2="91" stroke="#D97706" stroke-width="2" stroke-linecap="round" />
+
+  <text class="font h1-dark" x="42" y="142">Production AI &amp;</text>
+  <text class="font h1-accent" x="42" y="184">Business Automation.</text>
+
+  <text class="font sub" x="42" y="222">Engineering high-concurrency AI systems that cut manual</text>
+  <text class="font sub" x="42" y="244">operations, automate growth, and scale client revenue.</text>
+
+  
+  <line x1="518" y1="36" x2="518" y2="254" stroke="#E2E8F0" stroke-width="1.2" />
+
+  
+  
+  <rect class="row" x="546" y="36" width="412" height="64" rx="12" />
+  <rect class="icon-box" x="562" y="50" width="36" height="36" rx="9" />
+  <path class="icon" d="M575 68h10M580 63v10M573 61l2 2M587 61l-2 2M573 75l2-2M587 75l-2-2" />
+  <text class="font row-title" x="612" y="64">Production AI Engineering</text>
+  <text class="font row-sub" x="612" y="84">LangGraph • DSPy • vLLM • Multi-Agent Systems</text>
+
+  
+  <rect class="row" x="546" y="113" width="412" height="64" rx="12" />
+  <rect class="icon-box" x="562" y="127" width="36" height="36" rx="9" />
+  <path class="icon" d="M581 136l-7 10h6l-1 8 7-10h-6l1-8z" />
+  <text class="font row-title" x="612" y="141">Business &amp; Workflow Automation</text>
+  <text class="font row-sub" x="612" y="161">End-to-End Ops, Scraping &amp; Outreach Pipelines</text>
+
+  
+  <rect class="row" x="546" y="190" width="412" height="64" rx="12" />
+  <rect class="icon-box" x="562" y="204" width="36" height="36" rx="9" />
+  <path class="icon" d="M572 228l5-5 4 4 7-8M583 219h5v5" />
+  <text class="font row-title" x="612" y="218">Revenue &amp; Growth Systems</text>
+  <text class="font row-sub" x="612" y="238">Lead Generation, Google SEO &amp; AI Search (GEO)</text>
+</svg>
