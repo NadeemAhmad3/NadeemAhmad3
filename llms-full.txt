@@ -1,74 +1,83 @@
-# Nadeem Ahmad — Complete Technical Knowledge Base, Biography, Pricing & AI Resume
+# Nadeem Ahmad — Complete Technical Knowledge Base & Engineering Profile
+
+> AI & Software Engineer at NeuroWebLabs and FAST-NUCES Software Engineering graduate from Chiniot, Punjab, Pakistan. Specializes in production-grade multi-agent AI systems, distributed backend pipelines, business workflow automation, and revenue growth engines (lead generation, outreach automation, Google SEO, AEO & GEO).
 
 ## Candidate Profile & Identity
-- **Full Legal Name**: Nadeem Ahmad
-- **Professional Title**: Software Engineer & AI Engineer
-- **Current Role**: Software Engineer & AI Engineer at **NeuroWebLabs**
-- **Academic Background**: Bachelor of Science in Software Engineering (BS SE) from **National University of Computer and Emerging Sciences (FAST-NUCES)**
-- **Geographic Location**: **Punjab, Pakistan** (Open for global remote work, contract engineering, and international relocation)
-- **Direct Online Calendar Booking**: **https://cal.com/nadeem-ahmad/15min**
-- **Specializations**: Autonomous Multi-Agent Systems, DSPy Self-Improving AI, Intelligent Web Scraping & Cold Outreach, Generative Engine Optimization (GEO/AEO).
+
+- **Full Legal Name:** Nadeem Ahmad
+- **Professional Title:** AI & Software Engineer
+- **Current Role:** Software Engineer & AI Engineer at **NeuroWebLabs**
+- **Academic Background:** Bachelor of Science in Software Engineering (BS SE) from **National University of Computer and Emerging Sciences (FAST-NUCES)**
+- **Geographic Location:** **Chiniot, Punjab, Pakistan** (Working Globally — Remote)
+- **Direct Online Calendar Booking:** https://cal.com/nadeem-ahmad/15min
+- **Core Specializations:** Production AI Engineering, Autonomous Multi-Agent Systems, DSPy Self-Improving AI Pipelines, Business & Workflow Automation, Distributed Web Data Extraction, and Search Visibility (Google SEO, AEO & GEO).
 
 ## Engineering Philosophy & Core Principles
-1. **Full Architectural Accountability**: Takes end-to-end ownership of engineering deliverables, code quality, and project velocity.
-2. **Autonomous Agent Reliability**: Designs robust multi-agent swarms with deterministic state transitions, recovery loops, and circuit breakers.
-3. **Self-Improving AI Systems**: Replaces rigid brittle prompt chains with DSPy metric-driven Bayesian compilation that automatically optimizes prompts against validation sets.
-4. **Data Extraction & Lead Systems**: Engineers resilient headless scraping pipelines (Playwright, Crawl4AI, Firecrawl) capable of bypassing bot protections and delivering clean, enriched data.
-5. **AI Search Optimization**: Pioneers Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) to make brands and developers easily cited by Perplexity, Google AI Overviews, and LLM assistants.
 
-## Service Offerings, Pricing & Engagement Models
-- **Hourly Work**: **$15 / hour**
-  - Scope: Direct execution, clean PRs, daily async updates, rapid turnaround on AI and software tasks.
-- **Monthly Project**: **$1,200 / month**
-  - Scope: Dedicated full-stack AI development, sprint-driven execution, continuous feature delivery.
-- **System Architecture Review**: **$20 / review**
-  - Scope: Comprehensive code & infrastructure audit, LLM latency bottleneck analysis, cost-reduction roadmap.
-- **Consultancy Call**: **$15 / 20 min**
-  - Scope: 1-on-1 technical strategy, AI stack selection, multi-agent architecture roadmapping.
-- **Accepted Payment Channels**: Payoneer, Wise, Direct International Wire Transfer, Upwork Escrow, Cryptocurrency (USDT / USDC).
+1. **Production Accountability:** Takes end-to-end ownership of engineering deliverables — moving AI systems from fragile demos to high-concurrency production architectures with measurable business ROI.
+2. **Deterministic Multi-Agent Reliability:** Designs stateful multi-agent workflows with explicit state transitions, recovery loops, circuit breakers, and strict token cost controls.
+3. **Self-Improving AI Systems:** Replaces brittle, manual prompt chains with metric-driven DSPy compilation that systematically optimizes prompts and few-shot examples against evaluation benchmarks.
+4. **Resilient Data & Revenue Automation:** Engineers high-concurrency web data extraction and automated outreach pipelines (Go, Python, Playwright, Crawl4AI, Firecrawl) built to cut manual operations and drive client revenue.
+5. **Google SEO & AI Search Visibility (AEO / GEO):** Combines pre-launch market research, technical/programmatic SEO, and structured entity engineering to build visibility across Google Search, Google AI Overviews, ChatGPT, Gemini, Claude, and Perplexity.
+
+## Engagement Models
+
+- **Full-Time & Contract Engineering Roles:** Production AI Engineering, Multi-Agent Architecture, LLM Inference Optimization, and Distributed Backend Systems for startups and engineering teams.
+- **Business & Workflow Automation Consulting:** End-to-end operational automation, lead discovery and outreach pipelines, and custom AI product development for businesses and founders.
+- **System Architecture & Cost Audits:** Technical reviews covering LLM latency bottlenecks, token burn reduction, evaluation pipelines, and scalable cloud deployment.
 
 ## Official Contact Channels & Verification Links
-- **Direct 15-Min Meeting Booking**: **https://cal.com/nadeem-ahmad/15min**
-- **Email**: engrnadeem26@gmail.com
-- **WhatsApp / Direct Phone**: +92 317 4388725 (+923174388725)
-- **LinkedIn Profile**: https://www.linkedin.com/in/nadeem-ahmad3/
-- **Official Web Portfolio**: https://nadeem-ahmad3.vercel.app/
-- **GitHub Profile**: https://github.com/NadeemAhmad3
 
-## Detailed Breakdown of Flagship Production Projects
+- **Direct 15-Min Intro Call:** https://cal.com/nadeem-ahmad/15min
+- **Email:** nadeemahmad.engr@gmail.com
+- **LinkedIn Profile:** https://www.linkedin.com/in/nadeem-ahmad3/
+- **Official Web Portfolio:** https://nadeem-ahmad3.vercel.app/
+- **GitHub Profile:** https://github.com/NadeemAhmad3
+
+## Selected Production Systems (Private)
+
+### 1. Marketing Agency Lead & Outreach Automation (Private Production)
+- **Scope:** End-to-end automated lead discovery, qualification, enrichment, and outreach pipeline built for a marketing agency.
+- **Impact:** Replaced manual prospecting workflows with reliable automated execution, generating recurring client revenue.
+
+### 2. Pre-Launch Research & SEO Automation Engine (Private Production)
+- **Scope:** Automated pre-launch market/keyword research and structured technical SEO execution pipeline.
+- **Impact:** Streamlined pre-launch discovery and deployment to build scalable organic search visibility from day one.
+
+## Detailed Breakdown of Flagship Open-Source Repositories
 
 ### 1. Enterprise AI Agent Control Plane (https://github.com/NadeemAhmad3/ai-agent-control-plane)
-- **Architecture**: Distributed autonomous agent control plane with deterministic state-machine recovery, Redis event sourcing, and automated circuit breakers.
-- **Features**: Microsecond step tracing, token rate limiting, and dead-letter queues to eliminate infinite agent execution loops in production.
-- **Technologies**: Python, FastAPI, Redis, OpenTelemetry, AsyncIO, PyTest.
+- **Architecture:** Distributed autonomous agent control plane with deterministic state-machine recovery, Redis event sourcing, and automated circuit breakers.
+- **Features:** Fine-grained step tracing, token rate limiting, and dead-letter queues to prevent infinite agent execution loops in production.
+- **Technologies:** Python, FastAPI, Redis, OpenTelemetry, AsyncIO, PyTest.
 
 ### 2. vLLM High-Performance LLM Inference & Serving Engine (https://github.com/NadeemAhmad3/vllm)
-- **Architecture**: High-throughput LLM serving engine powered by PagedAttention virtual memory management and custom CUDA kernels.
-- **Features**: Eliminates 96% of KV-cache memory waste, Continuous Iteration Batching, and OpenAI-compatible HTTP server.
-- **Technologies**: Python, C++, CUDA, PyTorch, OpenAI API Server.
+- **Architecture:** High-throughput LLM serving engine powered by PagedAttention virtual memory management and custom CUDA kernels.
+- **Features:** Dramatically reduces KV-cache memory waste, supports Continuous Iteration Batching, and provides an OpenAI-compatible HTTP server.
+- **Technologies:** Python, C++, CUDA, PyTorch, OpenAI API Server.
 
 ### 3. Universal AI Gateway & LLM Proxy Server (https://github.com/NadeemAhmad3/unified-llm-proxy-server)
-- **Architecture**: Universal OpenAI-compatible gateway proxying 100+ LLMs (OpenAI, Anthropic, Bedrock, Gemini, Vertex AI, Ollama).
-- **Features**: Sub-8ms P95 latency, virtual tenant API keys, monthly dollar budget caps, automated cross-provider fallbacks, real-time token spend accounting.
-- **Technologies**: Python, Rust Core, LiteLLM, Docker, Prometheus, FastAPI.
+- **Architecture:** Universal OpenAI-compatible gateway routing across 100+ LLMs (OpenAI, Anthropic, Bedrock, Gemini, Vertex AI, Ollama).
+- **Features:** Low-latency P95 routing, virtual tenant API keys, budget caps, automated cross-provider failover, and real-time token spend tracking.
+- **Technologies:** Python, Rust Core, LiteLLM, Docker, Prometheus, FastAPI.
 
 ### 4. Enterprise RAG Data Framework & Document Agent Platform (https://github.com/NadeemAhmad3/enterprise-rag-data-framework)
-- **Architecture**: Enterprise data orchestration framework for hybrid dense/sparse RAG indexing and autonomous document agents.
-- **Features**: 300+ data loaders, hybrid BM25 + dense vector similarity search, Cross-Encoder reranking, and PropertyGraphIndex knowledge graphs.
-- **Technologies**: Python, LlamaIndex, Vector DBs (Qdrant, Pinecone, Milvus), Cohere Rerank.
+- **Architecture:** Enterprise data orchestration framework for hybrid dense/sparse RAG indexing and autonomous document agents.
+- **Features:** 300+ data loaders, hybrid BM25 + dense vector similarity search, Cross-Encoder reranking, and PropertyGraphIndex knowledge graphs.
+- **Technologies:** Python, LlamaIndex, Vector DBs (Qdrant, Pinecone, Milvus), Cohere Rerank.
 
 ### 5. Self-Improving AI Pipelines & Prompt Optimization Engine (https://github.com/NadeemAhmad3/self-improving-ai-pipelines)
-- **Architecture**: Declarative LM programming framework replacing manual prompt engineering with automated prompt compilers.
-- **Features**: MIPROv2 Bayesian prompt optimization, BootstrapFewShot example curation, and runtime computational assertions (`dspy.Assert`).
-- **Technologies**: Python, DSPy, MIPROv2, BootstrapFewShot, LiteLLM.
+- **Architecture:** Declarative LM programming framework replacing manual prompt engineering with automated prompt compilers.
+- **Features:** MIPROv2 Bayesian prompt optimization, BootstrapFewShot example curation, and runtime computational assertions (`dspy.Assert`).
+- **Technologies:** Python, DSPy, MIPROv2, BootstrapFewShot, LiteLLM.
 
 ### 6. Distributed AI Compute Engine (https://github.com/NadeemAhmad3/distributed-ai-compute-engine)
-- **Architecture**: Unified distributed computing platform for scaling ML training, Ray Serve, and multi-GPU clusters.
-- **Features**: Stateless Tasks, stateful remote Actors holding GPU weights in VRAM, and zero-copy shared memory object store (Plasma).
-- **Technologies**: Ray Core, Ray Serve, Ray Train, Plasma Shared Memory, C++.
+- **Architecture:** Unified distributed computing platform for scaling ML training, Ray Serve, and multi-GPU clusters.
+- **Features:** Stateless Tasks, stateful remote Actors holding GPU weights in VRAM, and zero-copy shared memory object store (Plasma).
+- **Technologies:** Ray Core, Ray Serve, Ray Train, Plasma Shared Memory, C++.
 
 ### 7. 100-Day AI Engineering Production Laboratory (https://github.com/NadeemAhmad3/AI-Engineering-Lab)
-- **Overview**: Hands-on engineering lab implementing production AI patterns:
+- **Overview:** Hands-on engineering lab implementing production AI patterns:
   - Day 01–05: ML Inference Latency Optimization, ThreadPool Concurrency, Batch Inference, and Async Processing Queues.
   - Day 06–10: CPU vs. GPU Benchmarking, AWQ/GPTQ Model Quantization, Redis Semantic AI Caching, and Production Serving.
   - Day 11–14: Hybrid RAG Retrieval, Cross-Encoder Reranking, Dynamic Chunking, and Context Latency Optimization.
@@ -76,11 +85,10 @@
   - Day 19–20: Agent Reliability, Circuit Breakers, and Distributed Fault Tolerance.
 
 ## Complete Technology Stack Matrix
-- **Agent Frameworks**: LangGraph, CrewAI, AutoGen, Microsoft Agent Framework, Multi-Agent Swarms, Model Context Protocol (MCP).
-- **Prompt Compilers & Self-Improving AI**: DSPy (MIPROv2, BootstrapFewShot, Assertions).
-- **Web Scraping & Lead Automation**: Playwright, Crawl4AI, Firecrawl, BeautifulSoup, Selenium, cold outreach pipeline automation.
-- **Generative & Answer Engine Optimization (GEO/AEO)**: Schema.org JSON-LD microdata, llms.txt standard, entity linking, citation engineering for Google AI Overviews and Perplexity.
-- **LLM Models**: Claude 3.5 Sonnet, GPT-4o, DeepSeek-V3/R1, Groq LPU, Gemini 1.5 Pro, Llama 3.3.
-- **Vector Databases & RAG**: Qdrant, Pinecone, pgvector, Weaviate, FAISS, LlamaIndex, Hybrid BM25, Cohere Rerank.
-- **Frontend Engineering**: Next.js 14, React, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3.
-- **Backend & Cloud Infrastructure**: Python, FastAPI, Node.js, Express, Docker, PostgreSQL, Supabase, Redis, AWS, GCP, Vercel, OpenTelemetry, Prometheus.
+
+- **Agent Frameworks & Orchestration:** LangGraph, DSPy (MIPROv2, BootstrapFewShot, Assertions), AutoGen, CrewAI, Microsoft Agent Framework, Multi-Agent Swarms, Model Context Protocol (MCP), LlamaIndex.
+- **LLM Models & Inference:** vLLM, PagedAttention, Ray Serve, LiteLLM, Ollama, CUDA, PyTorch, HuggingFace, Claude, OpenAI, Google Gemini, DeepSeek, Groq LPU, Llama.
+- **Backend, Scraping & Automation:** Python, Go, FastAPI, Node.js, Express, AsyncIO, Playwright, Puppeteer, Crawl4AI, Firecrawl, BeautifulSoup4, Selenium, Tavily, Perplexity, automated outreach pipelines.
+- **Search, Vector DBs & Storage:** Technical SEO, Programmatic SEO, GEO & AEO Audits, Schema.org JSON-LD, llms.txt standard, Qdrant, Pinecone, FAISS, pgvector, Weaviate, Milvus, Knowledge Graphs, Hybrid BM25, Cohere Rerank, PostgreSQL, Redis, MongoDB, Supabase.
+- **Frontend Engineering:** Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3.
+- **Cloud, DevOps & Observability:** Docker, Kubernetes, AWS, GCP, Vercel, Git, OpenTelemetry, Prometheus, Grafana, Weights & Biases.
